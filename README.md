@@ -6,6 +6,11 @@ SOC Analyst at a managed SOC in Ho Chi Minh City, moving into **detection engine
 - Python automation for SOC workflows (IOC enrichment, reporting via SIEM APIs)
 
 **Currently**
+**Open-source contributions**
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | [#6828](https://github.com/SigmaHQ/sigma/pull/6828): add missing systemd unit search paths to the auditd *Systemd Service Creation* rule, tested in a lab | In review |
+| [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | [#6829](https://github.com/SigmaHQ/sigma/pull/6829): add missing ATT&CK technique tags to two Linux rules | In review |
 - Building **SluiceGate**, an open-source SIEM pipeline (Vector → Kafka → ClickHouse) with SQL detections
 - Contributing to [SigmaHQ](https://github.com/SigmaHQ/sigma) ([#6828](https://github.com/SigmaHQ/sigma/pull/6828), [#6829](https://github.com/SigmaHQ/sigma/pull/6829))
 
