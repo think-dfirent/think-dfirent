@@ -1,5 +1,3 @@
-### Hi, I'm Cường 👋
-
 SOC Analyst at a managed SOC in Ho Chi Minh City, moving into **detection engineering**.
 
 **What I work on**
