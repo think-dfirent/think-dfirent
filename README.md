@@ -1,3 +1,5 @@
+### Hi, I'm Cường 👋
+
 SOC Analyst at a managed SOC in Ho Chi Minh City, moving into **detection engineering**.
 
 **What I work on**
@@ -12,3 +14,9 @@ SOC Analyst at a managed SOC in Ho Chi Minh City, moving into **detection engine
 **Stack:** Sigma · Elastic · Splunk · Logsign · QRadar · SentinelOne · Python · Linux · Docker
 
 📝 Blog: [think-dfirent.github.io](https://think-dfirent.github.io) · 💼 [LinkedIn](https://linkedin.com/in/mynameiscuong)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/think-dfirent/think-dfirent/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/think-dfirent/think-dfirent/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/think-dfirent/think-dfirent/output/github-snake.svg" />
+</picture>
