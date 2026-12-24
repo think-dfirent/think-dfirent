@@ -11,7 +11,7 @@ SOC Analyst at a managed SOC in Ho Chi Minh City, moving into **detection engine
 
 **Stack:** Sigma · Elastic · Splunk · Logsign · QRadar · SentinelOne · Python · Linux · Docker
 
-📝 Blog: [think-dfirent.github.io](https://think-dfirent.github.io) · 💼 [LinkedIn](https://linkedin.com/in/mynameiscuong)
+📝 Blog: [think-dfirent.pages.dev](https://think-dfirent.pages.dev) · 💼 [LinkedIn](https://linkedin.com/in/mynameiscuong)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/think-dfirent/think-dfirent/output/github-snake-dark.svg" />
